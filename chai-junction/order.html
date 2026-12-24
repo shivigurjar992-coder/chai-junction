@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Chai | Chai Junction</title><link rel="stylesheet" href="style.css"><script src="order.js" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M7 17h23v5a10 10 0 0 1-10 10h-3A10 10 0 0 1 7 22v-5Zm23 2h3a4 4 0 0 1 0 8h-4M5 35h28M13 12c-4-4 4-5 0-9m8 9c-4-4 4-5 0-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Chai Junction<span class="brand-dot">.</span></span></a>
+    <!-- Navigation wraps neatly on smaller screens. -->
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="chai.html">Chai Menu</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav>
+    <a class="sign-link" href="order.html" aria-current="page">Order Now <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main"><section class="page-intro"><div class="wrap"><p class="eyebrow"><span></span>YOUR CHAI ORDER</p><h1>Order your chai</h1><p class="intro-copy">Choose your favorite blends and prepare an order summary.</p></div></section>
+<section class="section-pad"><div class="wrap order-layout">
+<div class="form-card"><h2>Choose your cups</h2><p>Set a quantity for each blend.</p>
+<form id="order-form">
+<div class="order-item"><label for="masala-chai"><strong>Masala Chai</strong><small>₹120 per cup</small></label><input type="number" id="masala-chai" name="masala-chai" min="0" max="20" step="1" value="0" required></div>
+<div class="order-item"><label for="ginger-chai"><strong>Ginger Chai</strong><small>₹110 per cup</small></label><input type="number" id="ginger-chai" name="ginger-chai" min="0" max="20" step="1" value="0" required></div>
+<div class="order-item"><label for="cardamom-chai"><strong>Cardamom Chai</strong><small>₹120 per cup</small></label><input type="number" id="cardamom-chai" name="cardamom-chai" min="0" max="20" step="1" value="0" required></div>
+<div class="order-item"><label for="tulsi-chai"><strong>Tulsi Chai</strong><small>₹110 per cup</small></label><input type="number" id="tulsi-chai" name="tulsi-chai" min="0" max="20" step="1" value="0" required></div>
+<div class="order-item"><label for="kashmiri-kahwa"><strong>Kashmiri Kahwa</strong><small>₹150 per cup</small></label><input type="number" id="kashmiri-kahwa" name="kashmiri-kahwa" min="0" max="20" step="1" value="0" required></div>
+<div class="order-item"><label for="lemon-chai"><strong>Lemon Chai</strong><small>₹100 per cup</small></label><input type="number" id="lemon-chai" name="lemon-chai" min="0" max="20" step="1" value="0" required></div>
+<div class="order-item"><label for="chocolate-chai"><strong>Chocolate Chai</strong><small>₹140 per cup</small></label><input type="number" id="chocolate-chai" name="chocolate-chai" min="0" max="20" step="1" value="0" required></div>
+<button class="button" type="submit">Prepare order <span aria-hidden="true">→</span></button>
+</form></div>
+<aside class="contact-details"><h2>Order summary</h2><p id="total" aria-live="polite">Total: ₹0</p>
+<div id="summary-panel" hidden><label for="summary">Your order</label><textarea id="summary" readonly rows="9"></textarea><button class="button" id="copy-order" type="button">Copy order</button></div>
+<p id="order-status" role="status"></p>
+<p class="form-note">This website prepares a summary locally. Contact the café to confirm your order. No payment or order is sent from this page.</p>
+<a class="text-link" href="contact.html">Café contact details →</a></aside>
+</div></section></main>
+<footer class="site-footer">
+  <div class="footer-grid wrap">
+    <div class="footer-about">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M7 17h23v5a10 10 0 0 1-10 10h-3A10 10 0 0 1 7 22v-5Zm23 2h3a4 4 0 0 1 0 8h-4M5 35h28M13 12c-4-4 4-5 0-9m8 9c-4-4 4-5 0-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Chai Junction<span class="brand-dot">.</span></span></a>
+      <p>A welcoming tea house celebrating the comfort of Indian chai, one thoughtfully brewed cup at a time.</p>
+    </div>
+    <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="chai.html">Chai Menu</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li><li><a href="order.html">Order Now</a></li></ul></div>
+    <div><h2>Tea Menu</h2><ul><li><a href="chai.html#masala-chai">Masala Chai</a></li><li><a href="chai.html#ginger-chai">Ginger Chai</a></li><li><a href="chai.html#cardamom-chai">Cardamom Chai</a></li><li><a href="chai.html#tulsi-chai">Tulsi Chai</a></li><li><a href="chai.html#kashmiri-kahwa">Kashmiri Kahwa</a></li></ul></div>
+    <div><h2>Visit Us</h2><p>24 Spice Lane<br>Jaipur, Rajasthan 302001</p>
+      <p><a href="tel:+911415550142">+91 141 555 0142</a><br><a href="mailto:hello@chaijunction.example">hello@chaijunction.example</a></p>
+      <p>Mon–Sat · 9 am–8 pm<br>Sunday · 10 am–6 pm</p>
+    </div>
+  </div>
+  <div class="footer-bottom wrap"><span>© 2026 Chai Junction. All rights reserved.</span><span>Made for tea lovers.</span></div>
+</footer>
+</body></html>

@@ -1,0 +1,11 @@
+Photographs from Unsplash, used under the Unsplash License.
+License: https://unsplash.com/license
+Images are illustrative representations of the menu.
+
+wood-chai.jpg: https://unsplash.com/photos/P5wfT_V3OmE
+masala-chai.jpg: https://unsplash.com/photos/wG8S2o7cq5Y
+kahwa.jpg: https://unsplash.com/photos/_5dXErIEHRw
+lemon-chai.jpg: https://unsplash.com/photos/S50o2-sVDr0
+ginger-chai.jpg: https://unsplash.com/photos/kuIiEew8V-A
+chocolate-chai.jpg: https://unsplash.com/photos/RqBoo_uHIl4
+tulsi-chai.jpg: https://images.unsplash.com/photo-1571934811356-5cc061b6821f
